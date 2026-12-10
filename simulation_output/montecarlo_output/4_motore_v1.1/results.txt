@@ -1,0 +1,93 @@
+- Number of simulations: 200
+- Output directory: 4_motore_v1.1
+- Launch site: santa_margarida
+- Geometry v1.8, aerodynamics v1.8_nonozzle/CD_no_nozzle_1.8_cd_mach.csv, motor SRAD/v1.1, recovery v1.1, airbrakes None
+
+Out of Rail Time
+	Mean Value: 0.472 s
+	Standard Deviation: 0.001 s
+
+Out of Rail Velocity
+	Mean Value: 40.5 m/s
+	Standard Deviation: 0.077 m/s
+
+Apogee Time
+	Mean Value: 27.022 s
+	Standard Deviation: 0.053 s
+
+Apogee Altitude
+	Mean Value: 3573.078 m
+	Standard Deviation: 16.942 m
+
+Apogee X Position
+	Mean Value: 465.358 m
+	Standard Deviation: 38.535 m
+
+Apogee Y Position
+	Mean Value: -681.896 m
+	Standard Deviation: 50.709 m
+
+Impact Time
+	Mean Value: 200.086 s
+	Standard Deviation: 1.33 s
+
+Impact X Position
+	Mean Value: 770.26 m
+	Standard Deviation: 44.436 m
+
+Impact Y Position
+	Mean Value: -629.461 m
+	Standard Deviation: 58.729 m
+
+Impact Velocity
+	Mean Value: -6.556 m/s
+	Standard Deviation: 0.074 m/s
+
+Initial Static Margin
+	Mean Value: 2.006 c
+	Standard Deviation: 0.041 c
+
+Out of Rail Static Margin
+	Mean Value: 2.14 c
+	Standard Deviation: 0.041 c
+
+Final Static Margin
+	Mean Value: 3.161 c
+	Standard Deviation: 0.043 c
+
+Maximum Velocity
+	Mean Value: 301.895 m/s
+	Standard Deviation: 1.138 m/s
+
+Maximum Acceleration
+	Mean Value: 110.689 m/s^2
+	Standard Deviation: 0.424 m/s^2
+
+Maximum Aerodynamic Drag
+	Mean Value: 293.432 N
+	Standard Deviation: 2.325 N
+
+Maximum Aerodynamic Lift
+	Mean Value: 222.403 N
+	Standard Deviation: 30.479 N
+
+Maximum Aerodynamic Spin Moment
+	Mean Value: 0.0 N*m
+	Standard Deviation: 0.0 N*m
+
+Maximum Aerodynamic Bending Moment
+	Mean Value: 3.535 N*m
+	Standard Deviation: 0.1 N*m
+
+Drogue Parachute Trigger Time
+	Mean Value: 27.131 s
+	Standard Deviation: 0.053 s
+
+Drogue Parachute Fully Inflated Time
+	Mean Value: 28.92 s
+	Standard Deviation: 0.102 s
+
+Drogue Parachute Fully Inflated Velocity
+	Mean Value: 33.574 m/s
+	Standard Deviation: 1.914 m/s
+
